@@ -1,0 +1,36 @@
+h2,h3{
+    font-size: large;
+    color: rgb(68, 108, 144);
+    
+    
+}
+.header{
+    display: inline-flex;
+}
+*{
+    background-color:rgb(231, 223, 239) 
+}
+
+
+span{
+    text-align: justify;
+    display: inline-block;
+}
+.firstspan{
+    background-color:
+    margin: 20px 0px 0px 0px;
+}
+.spa{
+    
+    background-color: antiquewhite;
+}
+div{
+    text-align: justify;
+    background-color: rgb(250, 229, 201);
+    margin: 20px 0px 0px 0px;
+}
+footer{
+    text-align: start;
+    background-color: rgb(97, 93, 93);
+}
+
