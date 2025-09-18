@@ -1,4 +1,4 @@
-h2,h3{
+h2{
     font-size: large;
     color: rgb(68, 108, 144);
     
@@ -6,31 +6,58 @@ h2,h3{
 }
 .header{
     display: inline-flex;
+    border-width: 70px;
+}
+
+img{
+   border-radius: 50%;
+   float:left;
+   width:90px;
+   padding: 0px 10px 10px 0px ;
+
 }
 *{
-    background-color:rgb(231, 223, 239) 
+    background-color:rgb(231, 223, 239)
 }
 
 
 span{
     text-align: justify;
     display: inline-block;
+    float: right;
 }
 .firstspan{
     background-color:
-    margin: 20px 0px 0px 0px;
+    
 }
 .spa{
     
     background-color: antiquewhite;
+    font: optional;
+    float: inline-start;
 }
 div{
     text-align: justify;
     background-color: rgb(250, 229, 201);
-    margin: 20px 0px 0px 0px;
+
 }
 footer{
     text-align: start;
     background-color: rgb(97, 93, 93);
 }
+body{
+
+    margin-left: 40px;
+}
+.name{
+margin-top: 40px;
+padding: 3px;
+text-transform: uppercase;
+color: rgba(0, 0, 0, 0.8);
+}
+.personal{
+    border-radius: 50px;
+}
+
+
 
